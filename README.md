@@ -40,32 +40,43 @@ A full-stack web application to manage and track job applications with secure au
 
 ## 🧱 Project Structure
 
-### Backend
-
 ```
-com.jobtracker.backend
-├── controller
-├── service
-├── repository
-├── entity
-├── dto
-├── security
-├── config
-└── exception
-```
-
-### Frontend
-
-```
-src/app
-├── core
-│   ├── services
-│   ├── interceptors
-│   └── guards
-├── features
-│   ├── auth
-│   ├── dashboard
-│   └── applications
+job-application-tracker/
+├── backend/
+│   ├── pom.xml
+│   └── src/
+│       └── main/
+│           ├── java/com/jobtracker/backend/
+│           │   ├── controller/
+│           │   ├── service/
+│           │   ├── repository/
+│           │   ├── entity/
+│           │   ├── dto/
+│           │   ├── security/
+│           │   ├── config/
+│           │   └── exception/
+│           └── resources/
+│               └── application.properties
+├── frontend/
+│   ├── angular.json
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── tsconfig.json
+│   ├── tsconfig.app.json
+│   └── src/
+│       ├── index.html
+│       ├── main.ts
+│       ├── styles.css
+│       └── app/
+│           ├── core/
+│           │   ├── services/
+│           │   ├── interceptors/
+│           │   └── guards/
+│           └── features/
+│               ├── auth/
+│               ├── dashboard/
+│               └── applications/
+└── README.md
 ```
 
 ---
@@ -144,6 +155,7 @@ Update credentials in `application.properties` or environment variables.
 ### 3. Run Backend
 
 ```
+cd backend
 mvn spring-boot:run
 ```
 
